@@ -122,18 +122,6 @@ If you're working on interesting **AI systems, ML platforms, or data products**,
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jyothssena&show_icons=true)
-
----
-
-## 📈 Contribution Graph
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=jyothssena&theme=github)
-
----
-
 ## 🔬 Latest Experiments
 
 - RAG evaluation frameworks  
